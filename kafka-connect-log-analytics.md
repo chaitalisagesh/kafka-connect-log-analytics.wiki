@@ -1,4 +1,3 @@
-# Kafka Connect Log Analytics
 ## Log Analytics sink connector for Kafka-Connect
 * This connector pull messages from Kafka topic and send to log analytics custom logs
 * Only supported message format is JSON with schema
